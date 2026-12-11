@@ -1,0 +1,10 @@
+title: Wattwijs
+description: Onafhankelijke gids om thuis energie en geld te besparen in België.
+lang: nl-BE
+# Vul deze in zodra de partneraccounts actief zijn. Leeg = gewone links zonder tracking.
+affiliate:
+  bol_site_id: ""
+  coolblue_awin_id: ""
+  amazon_tag: ""
+baseurl: "/wattwijs"
+exclude: [README.md]

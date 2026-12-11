@@ -1,0 +1,8 @@
+<div class="product">
+  <h3>{{ include.name }}</h3>
+  <p>{{ include.why }}</p>
+  <p class="buy">
+    {% if include.bol %}<a rel="sponsored nofollow" target="_blank" href="https://www.bol.com/be/nl/s/?searchtext={{ include.bol | url_encode }}">Bekijk bij bol</a>{% endif %}
+    {% if include.coolblue %}<a rel="sponsored nofollow" target="_blank" href="https://www.coolblue.be/nl/zoeken?query={{ include.coolblue | url_encode }}">Bekijk bij Coolblue</a>{% endif %}
+  </p>
+</div>

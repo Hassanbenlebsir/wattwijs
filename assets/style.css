@@ -1,0 +1,12 @@
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:0 16px;line-height:1.6;color:#1d2430}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid #e3e6ea}
+.logo{font-weight:700;font-size:1.3em;text-decoration:none;color:#1d2430}
+nav a{margin-left:14px;color:#2a6f4e;text-decoration:none}
+a{color:#2a6f4e}
+h1{line-height:1.25}
+.meta{color:#6b7280;font-size:.9em}
+.disclosure{background:#f6f8f4;border-left:4px solid #2a6f4e;padding:8px 12px;font-size:.9em}
+.product{border:1px solid #e3e6ea;border-radius:8px;padding:4px 16px;margin:16px 0}
+.buy a{display:inline-block;background:#2a6f4e;color:#fff;padding:6px 12px;border-radius:6px;text-decoration:none;margin-right:8px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #e3e6ea;padding:6px 8px;text-align:left}
+footer{margin:40px 0 20px;padding-top:16px;border-top:1px solid #e3e6ea;font-size:.9em;color:#6b7280}
